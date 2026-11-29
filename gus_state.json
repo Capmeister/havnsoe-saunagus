@@ -88,6 +88,62 @@
       "time": "11:15",
       "status": "Køb billet",
       "available": true
+    },
+    "https://havnsoe.com/events/338-779-774-718-787-476-827-417-882-888-318-830-772-582-536-931-546-927-640-213/|Nuka’s Velvære gus 16.12.2026": {
+      "title": "Nuka’s Velvære gus 16.12.2026",
+      "url": "https://havnsoe.com/events/338-779-774-718-787-476-827-417-882-888-318-830-772-582-536-931-546-927-640-213/",
+      "date": "2026-12-16",
+      "time": "12:15",
+      "status": "Køb billet",
+      "available": true
+    },
+    "https://havnsoe.com/events/338-779-774-718-787-476-827-417-882-888-318-830-772-582-536-931-568-713-626-349/|Nuka’s “Bare Kvinder” 17.12.2026 (Tekstilfri gus kun for kvinder)": {
+      "title": "Nuka’s “Bare Kvinder” 17.12.2026 (Tekstilfri gus kun for kvinder)",
+      "url": "https://havnsoe.com/events/338-779-774-718-787-476-827-417-882-888-318-830-772-582-536-931-568-713-626-349/",
+      "date": "2026-12-17",
+      "time": "21:00",
+      "status": "Køb billet",
+      "available": true
+    },
+    "https://havnsoe.com/events/338-779-748-655-183-900-210-284-253-745-407-198/|Saunagus 18.12.2026 Ned i Tempo": {
+      "title": "Saunagus 18.12.2026 Ned i Tempo",
+      "url": "https://havnsoe.com/events/338-779-748-655-183-900-210-284-253-745-407-198/",
+      "date": "2026-12-18",
+      "time": "12:30",
+      "status": "Køb billet",
+      "available": true
+    },
+    "https://havnsoe.com/events/576-787-475-790-337-886-474-212-257-162-302/|Fyraftensgus 18.12.2026": {
+      "title": "Fyraftensgus 18.12.2026",
+      "url": "https://havnsoe.com/events/576-787-475-790-337-886-474-212-257-162-302/",
+      "date": "2026-12-18",
+      "time": "17:00",
+      "status": "Køb billet",
+      "available": true
+    },
+    "https://havnsoe.com/events/338-779-774-718-787-703-242-223-453-572-159-945-819/|Saunagus 19.12.2026": {
+      "title": "Saunagus 19.12.2026",
+      "url": "https://havnsoe.com/events/338-779-774-718-787-703-242-223-453-572-159-945-819/",
+      "date": "2026-12-19",
+      "time": "10:15",
+      "status": "Køb billet",
+      "available": true
+    },
+    "https://havnsoe.com/events/968-844-991-336-394-911-360-845-643/|Hyggegus m. Pandekager 20.12.2026 Hold 1": {
+      "title": "Hyggegus m. Pandekager 20.12.2026 Hold 1",
+      "url": "https://havnsoe.com/events/968-844-991-336-394-911-360-845-643/",
+      "date": "2026-12-20",
+      "time": "10:15",
+      "status": "Køb billet",
+      "available": true
+    },
+    "https://havnsoe.com/events/388-706-919-992-599-240-820-991-678/|Hyggegus m. Pandekager 20.12.2026 Hold 2": {
+      "title": "Hyggegus m. Pandekager 20.12.2026 Hold 2",
+      "url": "https://havnsoe.com/events/388-706-919-992-599-240-820-991-678/",
+      "date": "2026-12-20",
+      "time": "11:35",
+      "status": "Køb billet",
+      "available": true
     }
   }
 }
