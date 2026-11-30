@@ -78,7 +78,7 @@
       "url": "https://havnsoe.com/events/699-427-469-577-253-330-689-984-908-533-952-109/",
       "date": "2026-12-12",
       "time": "10:15",
-      "status": "Køb billet",
+      "status": "Sidste Par Billetter",
       "available": true
     },
     "https://havnsoe.com/events/388-706-919-992-569-577-182-567-530/|Rolig Lucia Gus 13.12.2026": {
@@ -86,8 +86,8 @@
       "url": "https://havnsoe.com/events/388-706-919-992-569-577-182-567-530/",
       "date": "2026-12-13",
       "time": "11:15",
-      "status": "Sidste Par Billetter",
-      "available": true
+      "status": "Udsolgt",
+      "available": false
     },
     "https://havnsoe.com/events/338-779-774-718-787-476-827-417-882-888-318-830-772-582-536-931-546-927-640-213/|Nuka’s Velvære gus 16.12.2026": {
       "title": "Nuka’s Velvære gus 16.12.2026",
@@ -118,8 +118,8 @@
       "url": "https://havnsoe.com/events/576-787-475-790-337-886-474-212-257-162-302/",
       "date": "2026-12-18",
       "time": "17:00",
-      "status": "Sidste Par Billetter",
-      "available": true
+      "status": "Udsolgt",
+      "available": false
     },
     "https://havnsoe.com/events/338-779-774-718-787-703-242-223-453-572-159-945-819/|Saunagus 19.12.2026": {
       "title": "Saunagus 19.12.2026",
