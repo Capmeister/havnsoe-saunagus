@@ -126,8 +126,8 @@
       "url": "https://havnsoe.com/events/968-844-991-336-394-911-360-845-643/",
       "date": "2026-12-20",
       "time": "10:15",
-      "status": "Køb billet",
-      "available": true
+      "status": "Udsolgt",
+      "available": false
     },
     "https://havnsoe.com/events/388-706-919-992-599-240-820-991-678/|Hyggegus m. Pandekager 20.12.2026 Hold 2": {
       "title": "Hyggegus m. Pandekager 20.12.2026 Hold 2",
