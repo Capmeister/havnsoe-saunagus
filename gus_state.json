@@ -1,22 +1,6 @@
 {
   "version": 3,
   "events": {
-    "https://havnsoe.com/events/338-779-748-655-183-900-210-284-253-745-407/|Saunagus 04.12.2026 Ned i Tempo": {
-      "title": "Saunagus 04.12.2026 Ned i Tempo",
-      "url": "https://havnsoe.com/events/338-779-748-655-183-900-210-284-253-745-407/",
-      "date": "2026-12-04",
-      "time": "12:30",
-      "status": "Se detaljer",
-      "available": false
-    },
-    "https://havnsoe.com/events/faelles-fyraften-06-02-2026-735-612-379-288-404-316-215-224/|Fælles Fyraften 04.12.2026": {
-      "title": "Fælles Fyraften 04.12.2026",
-      "url": "https://havnsoe.com/events/faelles-fyraften-06-02-2026-735-612-379-288-404-316-215-224/",
-      "date": "2026-12-04",
-      "time": "17:00",
-      "status": "Se detaljer",
-      "available": false
-    },
     "https://havnsoe.com/events/699-427-469-577-253-330-689-984-908-533-546/|Marathon Gus 05.12.2026": {
       "title": "Marathon Gus 05.12.2026",
       "url": "https://havnsoe.com/events/699-427-469-577-253-330-689-984-908-533-546/",
