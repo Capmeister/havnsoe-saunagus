@@ -41,6 +41,14 @@
       "status": "Udsolgt",
       "available": false
     },
+    "https://havnsoe.com/events/godnat-nytaars-gus-m-pandekager-30-12-2025-479-806-823-336-482-943-444/|Pop Up Godnat Gus 18.12.2026 “Rock-Rom og de grå sider”": {
+      "title": "Pop Up Godnat Gus 18.12.2026 “Rock-Rom og de grå sider”",
+      "url": "https://havnsoe.com/events/godnat-nytaars-gus-m-pandekager-30-12-2025-479-806-823-336-482-943-444/",
+      "date": "2026-12-18",
+      "time": "22:15",
+      "status": "Køb billet",
+      "available": true
+    },
     "https://havnsoe.com/events/338-779-774-718-787-703-242-223-453-572-159-945-819/|Saunagus 19.12.2026": {
       "title": "Saunagus 19.12.2026",
       "url": "https://havnsoe.com/events/338-779-774-718-787-703-242-223-453-572-159-945-819/",
@@ -65,6 +73,14 @@
       "status": "Udsolgt",
       "available": false
     },
+    "https://havnsoe.com/events/godnat-nytaars-gus-m-pandekager-30-12-2025-479-806-823-336-482-943-257/|Pop Up Godnat Gus 20.12.2026": {
+      "title": "Pop Up Godnat Gus 20.12.2026",
+      "url": "https://havnsoe.com/events/godnat-nytaars-gus-m-pandekager-30-12-2025-479-806-823-336-482-943-257/",
+      "date": "2026-12-20",
+      "time": "22:15",
+      "status": "Køb billet",
+      "available": true
+    },
     "https://havnsoe.com/events/338-779-774-718-787-476-827-417-882-888-318-830-772-582-536-931-568-713-626-492/|Saunagus 21.12.2026": {
       "title": "Saunagus 21.12.2026",
       "url": "https://havnsoe.com/events/338-779-774-718-787-476-827-417-882-888-318-830-772-582-536-931-568-713-626-492/",
@@ -78,6 +94,62 @@
       "url": "https://havnsoe.com/events/338-779-774-718-787-476-827-417-882-888-318-830-772-582-536-931-546-927-640-213-943/",
       "date": "2026-12-23",
       "time": "12:15",
+      "status": "Køb billet",
+      "available": true
+    },
+    "https://havnsoe.com/events/jule-gustjeneste-24-12-2025-hold-1-755/|Jule Gustjeneste 24.12.2026 Hold 1": {
+      "title": "Jule Gustjeneste 24.12.2026 Hold 1",
+      "url": "https://havnsoe.com/events/jule-gustjeneste-24-12-2025-hold-1-755/",
+      "date": "2026-12-24",
+      "time": "10:15",
+      "status": "Køb billet",
+      "available": true
+    },
+    "https://havnsoe.com/events/jule-gustjeneste-24-12-2025-hold-1-755-591/|Jule Gustjeneste 24.12.2026 Hold 2": {
+      "title": "Jule Gustjeneste 24.12.2026 Hold 2",
+      "url": "https://havnsoe.com/events/jule-gustjeneste-24-12-2025-hold-1-755-591/",
+      "date": "2026-12-24",
+      "time": "11:35",
+      "status": "Køb billet",
+      "available": true
+    },
+    "https://havnsoe.com/events/338-779-774-718-787-476-827-417-882-888-318-830-772-582-536-931-568-713-626-492-637/|Saunagus 25.12.2026": {
+      "title": "Saunagus 25.12.2026",
+      "url": "https://havnsoe.com/events/338-779-774-718-787-476-827-417-882-888-318-830-772-582-536-931-568-713-626-492-637/",
+      "date": "2026-12-25",
+      "time": "11:15",
+      "status": "Køb billet",
+      "available": true
+    },
+    "https://havnsoe.com/events/338-779-774-718-787-476-827-417-882-888-318-830-772-582-536-931-568-713-626-492-637-964/|Saunagus 28.12.2026": {
+      "title": "Saunagus 28.12.2026",
+      "url": "https://havnsoe.com/events/338-779-774-718-787-476-827-417-882-888-318-830-772-582-536-931-568-713-626-492-637-964/",
+      "date": "2026-12-28",
+      "time": "11:15",
+      "status": "Køb billet",
+      "available": true
+    },
+    "https://havnsoe.com/events/338-779-774-718-787-476-827-417-882-888-318-830-772-582-536-931-546-927-640-213-943-752/|Nuka’s Velvære gus 30.12.2026": {
+      "title": "Nuka’s Velvære gus 30.12.2026",
+      "url": "https://havnsoe.com/events/338-779-774-718-787-476-827-417-882-888-318-830-772-582-536-931-546-927-640-213-943-752/",
+      "date": "2026-12-30",
+      "time": "12:15",
+      "status": "Køb billet",
+      "available": true
+    },
+    "https://havnsoe.com/events/jule-gustjeneste-24-12-2025-hold-1-755-590/|Nytårs Gustjeneste 31.12.2026 Hold 1": {
+      "title": "Nytårs Gustjeneste 31.12.2026 Hold 1",
+      "url": "https://havnsoe.com/events/jule-gustjeneste-24-12-2025-hold-1-755-590/",
+      "date": "2026-12-31",
+      "time": "10:15",
+      "status": "Køb billet",
+      "available": true
+    },
+    "https://havnsoe.com/events/jule-gustjeneste-24-12-2025-hold-1-755-591-292/|Nytårs Gustjeneste 31.12.2026 Hold 2": {
+      "title": "Nytårs Gustjeneste 31.12.2026 Hold 2",
+      "url": "https://havnsoe.com/events/jule-gustjeneste-24-12-2025-hold-1-755-591-292/",
+      "date": "2026-12-31",
+      "time": "11:35",
       "status": "Køb billet",
       "available": true
     }
