@@ -1,14 +1,6 @@
 {
   "version": 3,
   "events": {
-    "https://havnsoe.com/events/388-706-919-992-569-577-182-567-530/|Rolig Lucia Gus 13.12.2026": {
-      "title": "Rolig Lucia Gus 13.12.2026",
-      "url": "https://havnsoe.com/events/388-706-919-992-569-577-182-567-530/",
-      "date": "2026-12-13",
-      "time": "11:15",
-      "status": "Se detaljer",
-      "available": false
-    },
     "https://havnsoe.com/events/338-779-774-718-787-476-827-417-882-888-318-830-772-582-536-931-546-927-640-213/|Nuka’s Velvære gus 16.12.2026": {
       "title": "Nuka’s Velvære gus 16.12.2026",
       "url": "https://havnsoe.com/events/338-779-774-718-787-476-827-417-882-888-318-830-772-582-536-931-546-927-640-213/",
@@ -46,8 +38,8 @@
       "url": "https://havnsoe.com/events/godnat-nytaars-gus-m-pandekager-30-12-2025-479-806-823-336-482-943-444/",
       "date": "2026-12-18",
       "time": "22:15",
-      "status": "Køb billet",
-      "available": true
+      "status": "Udsolgt",
+      "available": false
     },
     "https://havnsoe.com/events/338-779-774-718-787-703-242-223-453-572-159-945-819/|Saunagus 19.12.2026": {
       "title": "Saunagus 19.12.2026",
