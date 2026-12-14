@@ -142,8 +142,8 @@
       "url": "https://havnsoe.com/events/jule-gustjeneste-24-12-2025-hold-1-755-591-292/",
       "date": "2026-12-31",
       "time": "11:35",
-      "status": "Køb billet",
-      "available": true
+      "status": "Udsolgt",
+      "available": false
     }
   }
 }
