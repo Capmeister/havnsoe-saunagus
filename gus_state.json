@@ -1,30 +1,6 @@
 {
   "version": 3,
   "events": {
-    "https://havnsoe.com/events/338-779-748-655-183-900-210-284-253-745-407-198/|Saunagus 18.12.2026 Ned i Tempo": {
-      "title": "Saunagus 18.12.2026 Ned i Tempo",
-      "url": "https://havnsoe.com/events/338-779-748-655-183-900-210-284-253-745-407-198/",
-      "date": "2026-12-18",
-      "time": "12:30",
-      "status": "Se detaljer",
-      "available": false
-    },
-    "https://havnsoe.com/events/576-787-475-790-337-886-474-212-257-162-302/|Fyraftensgus 18.12.2026": {
-      "title": "Fyraftensgus 18.12.2026",
-      "url": "https://havnsoe.com/events/576-787-475-790-337-886-474-212-257-162-302/",
-      "date": "2026-12-18",
-      "time": "17:00",
-      "status": "Se detaljer",
-      "available": false
-    },
-    "https://havnsoe.com/events/godnat-nytaars-gus-m-pandekager-30-12-2025-479-806-823-336-482-943-444/|Pop Up Godnat Gus 18.12.2026 “Rock-Rom og de grå sider”": {
-      "title": "Pop Up Godnat Gus 18.12.2026 “Rock-Rom og de grå sider”",
-      "url": "https://havnsoe.com/events/godnat-nytaars-gus-m-pandekager-30-12-2025-479-806-823-336-482-943-444/",
-      "date": "2026-12-18",
-      "time": "22:15",
-      "status": "Udsolgt",
-      "available": false
-    },
     "https://havnsoe.com/events/338-779-774-718-787-703-242-223-453-572-159-945-819/|Saunagus 19.12.2026": {
       "title": "Saunagus 19.12.2026",
       "url": "https://havnsoe.com/events/338-779-774-718-787-703-242-223-453-572-159-945-819/",
