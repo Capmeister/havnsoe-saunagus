@@ -152,6 +152,22 @@
       "time": "17:00",
       "status": "Køb billet",
       "available": true
+    },
+    "https://havnsoe.com/events/338-779-774-718-787-703-242-223-453-572-159-691-785/|Saunagus 09.01.2027": {
+      "title": "Saunagus 09.01.2027",
+      "url": "https://havnsoe.com/events/338-779-774-718-787-703-242-223-453-572-159-691-785/",
+      "date": "2027-01-09",
+      "time": "10:15",
+      "status": "Køb billet",
+      "available": true
+    },
+    "https://havnsoe.com/events/pop-up-gus-12-01-2026-373-363-214-986-785-300-186/|Gustjeneste 10.01.2027": {
+      "title": "Gustjeneste 10.01.2027",
+      "url": "https://havnsoe.com/events/pop-up-gus-12-01-2026-373-363-214-986-785-300-186/",
+      "date": "2027-01-10",
+      "time": "10:15",
+      "status": "Køb billet",
+      "available": true
     }
   }
 }
