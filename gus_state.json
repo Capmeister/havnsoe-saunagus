@@ -78,8 +78,8 @@
       "url": "https://havnsoe.com/events/576-787-475-790-337-886-474-212-257-162-302-627/",
       "date": "2027-01-01",
       "time": "17:00",
-      "status": "Køb billet",
-      "available": true
+      "status": "Udsolgt",
+      "available": false
     },
     "https://havnsoe.com/events/699-427-469-577-253-330-689-984-908-533-952-109-139/|Marathon Gus 02.01.2027": {
       "title": "Marathon Gus 02.01.2027",
