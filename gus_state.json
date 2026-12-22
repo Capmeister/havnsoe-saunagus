@@ -78,16 +78,16 @@
       "url": "https://havnsoe.com/events/699-427-469-577-253-330-689-984-908-533-952-109-139/",
       "date": "2027-01-02",
       "time": "10:15",
-      "status": "Køb billet",
-      "available": true
+      "status": "Udsolgt",
+      "available": false
     },
     "https://havnsoe.com/events/968-844-991-336-394-911-360-653-333/|Hyggegus m. Pandekager 03.01.2027 Hold 1": {
       "title": "Hyggegus m. Pandekager 03.01.2027 Hold 1",
       "url": "https://havnsoe.com/events/968-844-991-336-394-911-360-653-333/",
       "date": "2027-01-03",
       "time": "10:15",
-      "status": "Sidste Par Billetter",
-      "available": true
+      "status": "Udsolgt",
+      "available": false
     },
     "https://havnsoe.com/events/388-706-919-992-599-240-820-733-297/|Hyggegus m. Pandekager 03.01.2027 Hold 2": {
       "title": "Hyggegus m. Pandekager 03.01.2027 Hold 2",
